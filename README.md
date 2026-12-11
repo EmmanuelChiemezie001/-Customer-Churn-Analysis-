@@ -27,5 +27,5 @@ Power BI dashboard (.pbix) and PDF
 
 - ## TOOLS USED
 - SQL: business questions and analysis
-Excel: data cleaning
-Power BI: dashboard and visualization
+- Excel: data cleaning
+- Power BI: dashboard and visualization
