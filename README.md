@@ -24,3 +24,8 @@ Power BI dashboard (.pbix) and PDF
 - Offer flexible and affordable subscription packages.
 - Identify high-risk customers for targeted interventions.
 - Monitor churn and revenue performance regularly.
+
+- ## TOOLS USED
+- SQL: business questions and analysis
+Excel: data cleaning
+Power BI: dashboard and visualization
