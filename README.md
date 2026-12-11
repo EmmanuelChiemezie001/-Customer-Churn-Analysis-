@@ -19,7 +19,7 @@ Power BI dashboard (.pbix) and PDF
 - Customer distribution by gender is relatively balanced.
 
 - ## RECOMMENDATION
-- - Introduce customer loyalty and retention programmes.
+- Introduce customer loyalty and retention programmes.
 - Improve technical support and network reliability.
 - Offer flexible and affordable subscription packages.
 - Identify high-risk customers for targeted interventions.
