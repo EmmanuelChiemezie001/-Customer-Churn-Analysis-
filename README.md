@@ -6,10 +6,10 @@ This project involves an exploratory analysis of telecommunications customer dat
 The analysis provides actionable insights to support data-driven decision-making, improve customer retention strategies, minimise revenue losses, and enhance overall business performance.
 
 ## CONTENTS
-Excel workbook: Raw, Clean and Cleaning_Log sheets
-Cleaned dataset (CSV)
-SQL script with insights
-Power BI dashboard (.pbix) and PDF
+- Excel workbook: Raw, Clean and Cleaning_Log sheets
+- Cleaned dataset (CSV)
+- SQL script with insights
+- Power BI dashboard (.pbix) and PDF
 
 ## KEY FINDINGS
 - 1,869 customers churned, representing approximately 26.5%.
@@ -24,6 +24,9 @@ Power BI dashboard (.pbix) and PDF
 - Offer flexible and affordable subscription packages.
 - Identify high-risk customers for targeted interventions.
 - Monitor churn and revenue performance regularly.
+
+- ## CONCLUSION
+- Telco faces a significant customer retention challenge. Improving service quality, customer satisfaction and implementing data-driven retention strategies will help reduce churn, protect revenue and promote sustainable business growth.
 
 - ## TOOLS USED
 - SQL: business questions and analysis
